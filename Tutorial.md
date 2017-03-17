@@ -6,12 +6,12 @@ You can register by visiting the [GIN website](https://gin.g-node.org).
 
 ## Basic usage
 
-Basic usage help is included in the command line and can be printed by typing
+Basic usage help is included in the command line and can be printed using:
 ```
 gin --help
 ```
 
-Extended descriptions of all commands can be printed by typing
+Extended descriptions of all commands can be printed using:
 ```
 gin cmdhelp
 ```
@@ -20,7 +20,7 @@ ___
 
 ## Quickstart tutorial
 
-This is an quickstart tutorial.
+This is a quickstart tutorial.
 It explains a common workflow that one might go through when using the client.
 For more detailed descriptions of what each command is doing, read the next section.
 
@@ -49,7 +49,7 @@ For example, if user `user` has a repository called `tutorial`, the full reposit
 
 #### Get gin repository from the server
 
-Once the repository is created on the server, it's time to download the (empty) new repository and initialise the directory local directory that we will use to upload and download data.
+Once the repository is created on the server, it's time to download the (empty) new repository and initialise the local directory that we will use to upload and download data.
 As mentioned above, for the tutorial we are assuming the username is `user` and the repository name is `tutorial`.
 The `gin get` command requires us to specify the full name of the repository.
 
