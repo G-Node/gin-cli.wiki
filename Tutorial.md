@@ -96,14 +96,14 @@ To upload the files that are now inside the `tutorial` directory, simply issue t
 gin upload
 ```
 
-This will "commit" your changes, in other words, it will detect the new files in the directory, add them to the repository, and start uploading to the GIN server.
+This will *commit* your changes, in other words, it will detect the new files in the directory, add them to the repository, and start uploading to the GIN server.
 
-Every time you perform a `gin upload` the changes are saved and uploaded and a "checkpoint" is made of your data.
+Every time you perform a `gin upload` the changes are saved and uploaded and a *checkpoint* is made of your data.
 See the notes below on details regarding checkpoints.
 
-Note that "upload" here doesn't only mean sending new files and changes to the server.
+Note that *upload* here doesn't only mean sending new files and changes to the server.
 This command sends *all* changes made in the directory to the server, including deletions, renames, etc.
-Therefore, if you delete files from the directory on your computer and perform a `gin upload`, the deletion will also be "uploaded", so to speak, and the file will be removed from the server as well.
+Therefore, if you delete files from the directory on your computer and perform a `gin upload`, the deletion will also be *uploaded*, so to speak, and the file will be removed from the server as well.
 
 
 #### Fetch any repository updates from the server
