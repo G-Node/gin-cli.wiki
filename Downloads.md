@@ -1,4 +1,4 @@
-The GIN command line client is available for [Windows](#windows), [Linux](#linux), and [macOS](#macos).
+The GIN command line client is available for [Windows](#windows), [macOS](#macos), and [Linux](#linux).
 
 You can see a full list of available downloads on the [GIN website](https://web.gin.g-node.org/release/).
 
