@@ -62,7 +62,7 @@ For instance
 gin repos alice
 ```
 will list all repositories owned by the user `alice` that you can download.
-This includes **public** repositories owned by Alice as well as repositories that Alice has chosen to share with you.
+This includes **public** repositories owned by Alice as well as repositories that Alice has chosen to **share** with you.
 
 
 #### Get gin repository from the server
