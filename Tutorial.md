@@ -1,7 +1,7 @@
 ## Prerequisites
 
 Using the gin command line client requires an active gin account.
-You can register by visiting the [GIN web page](https://gin.g-node.org).
+You can register by visiting the [GIN website](https://gin.g-node.org).
 
 
 ## Basic usage
