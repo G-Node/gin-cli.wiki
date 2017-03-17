@@ -122,3 +122,61 @@ ___
 
 *A more advanced tutorial with explanation of the internals of the client is being prepared and will be available soon.*
 
+
+<!---
+Tutorial where stuff gets actually explained
+============================================
+
+```
+# login with your user; in our example the user is called "demo"
+
+	gin login demo
+	Password: *****
+
+# user demo has been logged in. Any previously logged in user has been logged out automatically.
+
+# One thing to note is, that a new repository cannot be created from within an
+# existing directory. It has to be created at the server and fetched to properly
+# set up the contents of the repository, before files can be added.
+
+# first move to a directory where you want to create a new repository.
+# create a new repository called "project2017" on the server.
+# the combination of "username/repositoryname" has to be unique.
+# use only ASCII characters as "repositoryname"
+
+	gin create project2017
+
+# initial get the created repository from the server.
+# get always requires the unique combination of "username/repositoryname"
+
+	gin get demo/project2017
+
+# now you can move into the repository and add files and directories
+
+	cd project2017
+	[add files to repository]
+
+# Any changed files can be uploaded to the server using the `upload` command.
+
+	gin upload
+
+# If the contents of your repository have been updated e.g. by uploading
+# changes from another workstation, you can update any local repository
+# using the "download" command.
+
+	gin download
+
+# You can add collaborators to your repository via the repository settings 
+# at the gin homepage (https://gin.g-node.org).
+
+
+Advanced commands
+=================
+
+Take a look at these commands to get the most out of the gin client!
+
+# display the change history of a current directory
+
+	git log
+```
+--->
