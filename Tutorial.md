@@ -47,6 +47,24 @@ Repository names must be unique for a user (i.e., a single user cannot have two 
 For example, if user `user` has a repository called `tutorial`, the full repository name is `user/tutorial`.
 
 
+#### List repositories on the server
+
+You can see a list of the repositories that you own using:
+```
+gin repos user
+```
+
+Omitting the username for this command lists all public repositories.
+Additionally, you can use the same command to see a list of repositories owned by any given user that are accessible by you.
+
+For instance
+```
+gin repos alice
+```
+will list all repositories owned by the user `alice` that you can download.
+This includes **public** repositories owned by Alice as well as repositories that Alice has chosen to share with you.
+
+
 #### Get gin repository from the server
 
 Once the repository is created on the server, it's time to download the (empty) new repository and initialise the local directory that we will use to upload and download data.
@@ -68,7 +86,7 @@ cd tutorial
 
 #### Add files to the local directory
 
-Copy some data files, or source code into the `tutorial` directory using any method you like.
+Copy some data files, or source code into the `tutorial` directory using any regular method for copying files.
 
 
 #### Upload new files to the server
