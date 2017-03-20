@@ -18,6 +18,9 @@ gin help <command>
 where `<command>` can be any one of `login`, `logout`, `create`, `get`,
 `upload`, `download`, `repos`, `infos`, or `keys`.
 
+The help text for each command can also be found on the [help](help) page of
+this wiki.
+
 ___
 
 ## Quickstart tutorial
@@ -190,7 +193,7 @@ Tutorial where stuff gets actually explained
 
 	gin download
 
-# You can add collaborators to your repository via the repository settings 
+# You can add collaborators to your repository via the repository settings
 # at the gin homepage (https://gin.g-node.org).
 
 
