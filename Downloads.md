@@ -28,6 +28,7 @@ To use it:
 This will present you with a command prompt that is ready to use the client.
 Type `gin --help` and `gin cmdhelp` to see the available commands and their description.
 
+### Download links
 - [Download Windows package][windl]
 
 [windl]: https://web.gin.g-node.org/release/gin-cli_0.4-windows-386.zip
@@ -45,9 +46,10 @@ Once you've installed git annex, simply download the [gin client for macOS][macd
 
 Type `gin --help` and `gin cmdhelp` to see the available commands and their description.
 
+### Download links
 - [Download macOS binary][macdl]
 
-[macdl][https://web.gin.g-node.org/release/gin-cli_0.4-macos-amd64.tar.gz]
+[macdl]: [https://web.gin.g-node.org/release/gin-cli_0.4-macos-amd64.tar.gz]
 
 Linux
 -----
@@ -62,11 +64,12 @@ For Debian based distributions, we provide a bundled [deb file][debdl] which inc
 
 Type `gin --help` and `gin cmdhelp` to see the available commands and their description.
 
+### Download links
 - [Download Linux binary][linuxdl]
 - [Download deb package][debdl]
 
-[linuxdl][https://web.gin.g-node.org/release/gin-cli_0.4-linux-amd64.tar.gz]
-[debdl][https://web.gin.g-node.org/release/gin-cli_0.4.deb]
+[linuxdl]: [https://web.gin.g-node.org/release/gin-cli_0.4-linux-amd64.tar.gz]
+[debdl]: [https://web.gin.g-node.org/release/gin-cli_0.4.deb]
 
 
 Compiling from source
