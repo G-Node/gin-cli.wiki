@@ -11,10 +11,12 @@ Basic usage help is included in the command line and can be printed using:
 gin --help
 ```
 
-Extended descriptions of all commands can be printed using:
+Extended descriptions of commands can be printed using:
 ```
-gin cmdhelp
+gin help <command>
 ```
+where `<command>` can be any one of `login`, `logout`, `create`, `get`,
+`upload`, `download`, `repos`, `infos`, or `keys`.
 
 ___
 
