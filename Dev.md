@@ -22,6 +22,8 @@ For each `file` we need to check:
 - Is it in git annex? Y/N
 - If N: Is it in git? Y/N
 
+The commands used to answer the above questions also help identify the other conditions (e.g., local modifications).
+
 First question answered by:
 - `git annex whereis file`
 
