@@ -49,7 +49,7 @@ Type `gin --help` and `gin cmdhelp` to see the available commands and their desc
 ### Download links
 - [Download macOS binary][macdl]
 
-[macdl]: [https://web.gin.g-node.org/release/gin-cli_0.4-macos-amd64.tar.gz]
+[macdl]: https://web.gin.g-node.org/release/gin-cli_0.4-macos-amd64.tar.gz
 
 Linux
 -----
@@ -68,8 +68,8 @@ Type `gin --help` and `gin cmdhelp` to see the available commands and their desc
 - [Download Linux binary][linuxdl]
 - [Download deb package][debdl]
 
-[linuxdl]: [https://web.gin.g-node.org/release/gin-cli_0.4-linux-amd64.tar.gz]
-[debdl]: [https://web.gin.g-node.org/release/gin-cli_0.4.deb]
+[linuxdl]: https://web.gin.g-node.org/release/gin-cli_0.4-linux-amd64.tar.gz
+[debdl]: https://web.gin.g-node.org/release/gin-cli_0.4.deb
 
 
 Compiling from source
