@@ -21,12 +21,16 @@ Windows
 For Windows, we provide a bundled package that includes everything required to run the client.
 
 To use it:
-- Download the [zip file](https://web.gin.g-node.org/release/gin-cli_0.4-windows-386.zip)
+- Download the [zip file][windl]
 - Extract it anywhere on your hard drive (e.g., C:\gin)
 - Navigate to the gin directory and double click `gin.bat`
 
 This will present you with a command prompt that is ready to use the client.
 Type `gin --help` and `gin cmdhelp` to see the available commands and their description.
+
+- [Download Windows package][windl]
+
+[windl]: https://web.gin.g-node.org/release/gin-cli_0.4-windows-386.zip
 
 
 macOS
@@ -35,25 +39,34 @@ macOS
 On macOS, git annex is available for download from the [git annex website](https://git-annex.branchable.com/install/OSX/).
 Alternatively, it can be installed using [Homebrew](https://git-annex.branchable.com/install/OSX/Homebrew/) using `brew install git-annex`.
 
-Once you've installed git annex, simply download the [gin client for macOS](https://web.gin.g-node.org/release/gin-cli_0.4-macos-amd64.tar.gz), extract the archive, and put the file named `gin` in a location that's included in your `$PATH`.
+Once you've installed git annex, simply download the [gin client for macOS][macdl], extract the archive, and put the file named `gin` in a location that's included in your `$PATH`.
 
 *An installable package will be available soon.*
 
 Type `gin --help` and `gin cmdhelp` to see the available commands and their description.
 
+- [Download macOS binary][macdl]
+
+[macdl][https://web.gin.g-node.org/release/gin-cli_0.4-macos-amd64.tar.gz]
 
 Linux
 -----
 
-If your distribution's repositories provide git annex version 6, you may download the [gin client for Linux](https://web.gin.g-node.org/release/gin-cli_0.4-linux-amd64.tar.gz), extract the archive, and put the file named `gin` in a location that's included in your `$PATH`.
+If your distribution's repositories provide git annex version 6, you may download the [gin client for Linux][linuxdl], extract the archive, and put the file named `gin` in a location that's included in your `$PATH`.
 
 If your distribution does not provide version 6 of git annex, you can [download and install](https://git-annex.branchable.com/install/) it manually.
 
-For Debian based distributions, we provide a bundled [deb file](https://web.gin.g-node.org/release/gin-cli_0.4.deb) which includes git annex v6 and can be installed and used directly.
+For Debian based distributions, we provide a bundled [deb file][debdl] which includes git annex v6 and can be installed and used directly.
 
 *An RPM package will be available soon.*
 
 Type `gin --help` and `gin cmdhelp` to see the available commands and their description.
+
+- [Download Linux binary][linuxdl]
+- [Download deb package][debdl]
+
+[linuxdl][https://web.gin.g-node.org/release/gin-cli_0.4-linux-amd64.tar.gz]
+[debdl][https://web.gin.g-node.org/release/gin-cli_0.4.deb]
 
 
 Compiling from source
