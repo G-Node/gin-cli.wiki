@@ -49,4 +49,4 @@ Second question is answered by:
 ### Notes and observations
 
 - When annexed files are unlocked and checked out, git may show them as modified, even though they are not. If a file is detected as being annexed, we should ignore the git status of that file and use only the status reported by git annex.
-
+- In the client, we shouldn't distinguish between annexed files and files checked into git. 
