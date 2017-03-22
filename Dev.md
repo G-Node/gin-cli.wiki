@@ -44,3 +44,9 @@ Second question is answered by:
   Following this we need to check whether:
     - `git ls-files file` returns the file. This means that the file is checked into git.
     - `git ls-files file` returns nothing. This means the file is not tracked.
+
+
+### Notes and observations
+
+- When annexed files are in unlocked and checked out, git may show them as modified, even though they are not. If a file is detected as being annexed, we should ignore the git status of that file and use only the status reported by git annex.
+
