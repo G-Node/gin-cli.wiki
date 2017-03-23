@@ -47,6 +47,8 @@ Second question is answered by:
 
 Regardless of whether `file` is in git or git annex:
 - `git (annex) status file` will return `M` if the file is locally modified and the changes have not been committed. #CASE3
+- In order to detect files that have changed locally (that have been committed) and have not been pushed, we can read the output of `git diff --name-only origin/master` (or the default remote). #CASE4
+
 
 ### Notes and observations
 
