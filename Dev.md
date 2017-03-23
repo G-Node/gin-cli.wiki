@@ -45,6 +45,8 @@ Second question is answered by:
     - `git ls-files file` returns the file. This means that the file is checked into git.
     - `git ls-files file` returns nothing. This means the file is not tracked.
 
+Regardless of whether `file` is in git or git annex:
+- `git (annex) status file` will return `M` if the file is locally modified and the changes have not been committed. #CASE3
 
 ### Notes and observations
 
