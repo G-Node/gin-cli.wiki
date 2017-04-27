@@ -46,7 +46,7 @@ Second question is answered by:
     - `git ls-files file` returns nothing. This means the file is not tracked.
 
 Regardless of whether `file` is in git or git annex:
-- `git (annex) status file` will return `M` if the file is locally modified and the changes have not been committed. #CASE3
+- `git (annex) status file` will return `M` if the file is locally modified and the changes have not been committed. The case where a file has been added but not committed (status returns `A`) is considered the same as this case. #CASE3
 - In order to detect files that have changed locally (that have been committed) and have not been pushed, we can read the output of `git diff --name-only origin/master` (or the default remote). #CASE4
 - If files are changed remotely and have not been pulled locally, this can be detected by performing a `git diff --name-only ..origin/master` (or the default remote). However, this first requires a `git fetch`, to update the refs from the remotes (without merging). There may be a more straightforward way to do this with annexed files. #CASE5
 - `git (annex) status file` will return `?` if the file exists and is not being tracked. #CASE6
