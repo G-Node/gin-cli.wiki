@@ -1,3 +1,5 @@
+### We are currently updating the client. Well be back soon!
+
 The GIN command line client is available for [Windows](#windows), [macOS](#macos), and [Linux](#linux).
 
 Latest version downloads:
