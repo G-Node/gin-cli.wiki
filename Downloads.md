@@ -1,5 +1,3 @@
-### We are currently updating the client. Well be back soon!
-
 The GIN command line client is available for [Windows](#windows), [macOS](#macos), and [Linux](#linux).
 
 Latest version downloads:
@@ -8,13 +6,13 @@ Latest version downloads:
 - [Linux][linuxdl]
 - [deb package][debdl] (includes all dependencies)
 
-Looking for older versions? [Complete list of downloads](https://web.gin.g-node.org/release/?C=M;O=D).
+Looking for older versions? [Complete list of downloads](https://web.gin.g-node.org/G-Node/gin-cli-releases).
 
 
 Which do I need?
 ----------------
 
-The [GIN repository service](https://github.com/G-Node/gin-repo) is essentially a git server which also works as a git annex remote.
+The [GIN service](https://github.com/G-Node/gin) is essentially a git server which also works as a git annex remote.
 The GIN command line client works partially as a wrapper for git and git annex commands.
 Therefore, it depends on git and git annex.
 For git annex, it specifically depends on version 6.0 and above.
@@ -39,7 +37,7 @@ Type `gin --help` and `gin cmdhelp` to see the available commands and their desc
 ### Download links
 - [Download Windows package][windl]
 
-[windl]: https://web.gin.g-node.org/release/gin-cli-latest-windows-386.zip
+[windl]: https://web.gin.g-node.org/G-Node/gin-cli-releases/raw/master/gin-cli_0.6-windows-386.zip
 
 
 macOS
@@ -57,7 +55,7 @@ Type `gin --help` and `gin cmdhelp` to see the available commands and their desc
 ### Download links
 - [Download macOS binary][macdl]
 
-[macdl]: https://web.gin.g-node.org/release/gin-cli-latest-macos-amd64.tar.gz
+[macdl]: https://web.gin.g-node.org/G-Node/gin-cli-releases/raw/master/gin-cli_0.6-macos-amd64.tar.gz
 
 Linux
 -----
@@ -76,8 +74,8 @@ Type `gin --help` and `gin cmdhelp` to see the available commands and their desc
 - [Download Linux binary][linuxdl]
 - [Download deb package][debdl]
 
-[linuxdl]: https://web.gin.g-node.org/release/gin-cli-latest-linux-amd64.tar.gz
-[debdl]: https://web.gin.g-node.org/release/gin-cli-latest.deb
+[linuxdl]: https://web.gin.g-node.org/G-Node/gin-cli-releases/raw/master/gin-cli_0.6-linux-amd64.tar.gz
+[debdl]: https://web.gin.g-node.org/G-Node/gin-cli-releases/raw/master/gin-cli_0.6.deb
 
 
 Compiling from source
