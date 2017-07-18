@@ -4,6 +4,8 @@ In the future, it may become a full developer guide to how the gin client uses g
 
 ## gin ls
 
+> UPDATE 2017-07-18: This is outdated and inaccurate now. It needs to be updated to address the new way status is determined since we no longer use annex in version 6 mode.
+
 The `gin ls` command should print the status of all files in a given directory with respect to git and git annex.
 There are **6** cases that need to be identified:
 1. The file is checked into git annex and its contents are available locally. #CASE1
@@ -36,8 +38,9 @@ Second question is answered by:
 `file` is in annex:
 - `git annex whereis file` will return successfully and will give us the file info
   From this info we can determine whether:
-    - File contents are synced locally. It will have a remote which is the local directory, marked with `here: true`. #CASE1
+    - File contents are synced locally. It will have more than one remotes and one remote, which is the local directory, will be marked with `here: true`. #CASE1
     - File contents are not synced yet. All remotes will be marked with `here: false`. #CASE2
+    - File contents are added or committed but not synced. It will have only one remote, marked `here: true`, and no others. #CASE4
 
 `file` is not in annex:
 - `git annex whereis file` will return successfully but will return no info. This means that the file exists and it is either in git or it is untracked. If the command returns with an error, the file does not exist (we don't really care about the missing file case).
