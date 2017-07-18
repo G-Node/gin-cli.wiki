@@ -37,7 +37,7 @@ Type `gin --help` and `gin cmdhelp` to see the available commands and their desc
 ### Download links
 - [Download Windows package][windl]
 
-[windl]: https://web.gin.g-node.org/G-Node/gin-cli-releases/raw/master/gin-cli_0.6-windows-386.zip
+[windl]: https://web.gin.g-node.org/G-Node/gin-cli-releases/raw/master/gin-cli_latest-windows-386.zip
 
 
 macOS
@@ -55,7 +55,7 @@ Type `gin --help` and `gin cmdhelp` to see the available commands and their desc
 ### Download links
 - [Download macOS binary][macdl]
 
-[macdl]: https://web.gin.g-node.org/G-Node/gin-cli-releases/raw/master/gin-cli_0.6-macos-amd64.tar.gz
+[macdl]: https://web.gin.g-node.org/G-Node/gin-cli-releases/raw/master/gin-cli_latest-macos-amd64.tar.gz
 
 Linux
 -----
@@ -74,8 +74,8 @@ Type `gin --help` and `gin cmdhelp` to see the available commands and their desc
 - [Download Linux binary][linuxdl]
 - [Download deb package][debdl]
 
-[linuxdl]: https://web.gin.g-node.org/G-Node/gin-cli-releases/raw/master/gin-cli_0.6-linux-amd64.tar.gz
-[debdl]: https://web.gin.g-node.org/G-Node/gin-cli-releases/raw/master/gin-cli_0.6.deb
+[linuxdl]: https://web.gin.g-node.org/G-Node/gin-cli-releases/raw/master/gin-cli_latest-linux-amd64.tar.gz
+[debdl]: https://web.gin.g-node.org/G-Node/gin-cli-releases/raw/master/gin-cli_latest.deb
 
 
 Compiling from source
