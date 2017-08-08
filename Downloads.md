@@ -28,7 +28,7 @@ For Windows, we provide a bundled package that includes everything required to r
 To use it:
 - Download the [zip file][windl]
 - Extract it anywhere on your hard drive (e.g., C:\gin)
-- Navigate to the gin directory and double click `gin.bat`
+- Navigate to the gin directory and double click `gin-shell.bat`
 
 This will present you with a command prompt that is ready to use the client.
 Type `gin --help` and `gin cmdhelp` to see the available commands and their description.
