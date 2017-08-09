@@ -8,6 +8,7 @@ Latest version downloads:
 
 Looking for older versions? [Complete list of downloads](https://web.gin.g-node.org/G-Node/gin-cli-releases).
 
+NOTE: *Older versions are kept for archival purposes and are not supported. Incompatibilities between server and client changes could lead to unpredictable behaviour.*
 
 Which do I need?
 ----------------
