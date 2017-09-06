@@ -16,7 +16,8 @@ Extended descriptions of commands can be printed using:
 gin help <command>
 ```
 where `<command>` can be any one of `login`, `logout`, `create`, `get`,
-`upload`, `download`, `repos`, `infos`, or `keys`.
+`ls`, `unlock`, `lock`, `upload`, `download`, `get-content`, `remote-content`,
+`repos`, `infos`, or `keys`.
 
 The help text for each command can also be found on the [help](help) page of
 this wiki.
@@ -110,25 +111,36 @@ regular method for copying files.
 To upload the files that are now inside the `tutorial` directory, simply issue
 the upload command.
 ```
-gin upload
+gin upload .
 ```
 
 This will *commit* your changes, in other words, it will detect the new files
 in the directory, add them to the repository, and start uploading to the GIN
 server.
 
-Every time you perform a `gin upload` the changes are saved and uploaded and a
+Every time you perform a `gin upload .` the changes are saved and uploaded and a
 *checkpoint* is made of your data.
-<!---
-See the notes below on details regarding checkpoints.
---->
+
+The `.` that follows the upload command specifies that you want to upload every
+file in the current directory and below. You can instead upload individual
+files or directories by listing them on the command line.
+```
+gin upload file1.data recordings/recording1.h5
+```
+
+This will upload changes made to two files: `file1.data` and `recording1.h5`,
+where the latter is in the `recordings` directory.
 
 Note that *upload* here doesn't only mean sending new files and changes to the
-server.  This command sends *all* changes made in the directory to the server,
-including deletions, renames, etc.  Therefore, if you delete files from the
+server. This command sends *all* changes made in the directory to the server,
+including deletions, renames, etc. Therefore, if you delete files from the
 directory on your computer and perform a `gin upload`, the deletion will also
-be *uploaded*, so to speak, and the file will be removed from the server as
-well.
+be sent and the file will be removed from the server as well. Such changes can
+be synchronised without uploading any new files by not specifying any files or
+directories.
+```
+gin upload
+```
 
 
 #### Fetch any repository updates from the server
@@ -136,74 +148,54 @@ well.
 If changes are made to your data elsewhere, for example on another computer, or
 from another user that you share your data with, you can download these changes
 by typing the download command from within the repository.
-
 ```
 gin download
 ```
 
-___
+This command will only download changes made to the repository (file deletions,
+renames, etc) but any new files are downloaded as placeholders. Placeholder
+files are empty files that represent files uploaded to the repository but do
+not hold any of the data. This is useful for downloading the contents of some
+files without downloading the entire repository.
+
+If you would like to download *all* the data contained in a repository, you can
+do so using the `--content` flag.
+```
+gin download --content
+```
+
+This will synchronise the local directory with all changes made on the server
+and download the content of all files.
 
 
-#### Advanced tutorial
+#### Checking the status of your files
 
-*A more advanced tutorial with explanation of the internals of the client is
-being prepared and will be available soon.*
+While working with GIN repositories you will often need to check the status of
+your local files with respect to the remote repository. Files can be in one of
+a number of states:
 
+- Synced
+- No local content
+- Locally modified (unsaved)
+- Locally modified (not uploaded)
+- Untracked
 
-<!---
-Tutorial where stuff gets actually explained
-============================================
+To determine the status of files you can use the `ls` command.
+```
+gin ls
+```
+
+This will display all files under the current directory separated by their
+status. You can also see a full listing of files prefixed by an abbreviated
+status code.
 
 ```
-# login with your user; in our example the user is called "demo"
-
-	gin login demo
-	Password: *****
-
-# user demo has been logged in. Any previously logged in user has been logged out automatically.
-
-# One thing to note is, that a new repository cannot be created from within an
-# existing directory. It has to be created at the server and fetched to properly
-# set up the contents of the repository, before files can be added.
-
-# first move to a directory where you want to create a new repository.
-# create a new repository called "project2017" on the server.
-# the combination of "username/repositoryname" has to be unique.
-# use only ASCII characters as "repositoryname"
-
-	gin create project2017
-
-# initial get the created repository from the server.
-# get always requires the unique combination of "username/repositoryname"
-
-	gin get demo/project2017
-
-# now you can move into the repository and add files and directories
-
-	cd project2017
-	[add files to repository]
-
-# Any changed files can be uploaded to the server using the `upload` command.
-
-	gin upload
-
-# If the contents of your repository have been updated e.g. by uploading
-# changes from another workstation, you can update any local repository
-# using the "download" command.
-
-	gin download
-
-# You can add collaborators to your repository via the repository settings
-# at the gin homepage (https://gin.g-node.org).
-
-
-Advanced commands
-=================
-
-Take a look at these commands to get the most out of the gin client!
-
-# display the change history of a current directory
-
-	git log
+gin ls --short
 ```
---->
+
+As with many other commands, the status of individual files can be determined
+by specifying the files on the command line.
+
+```
+gin ls file1.data recordings/recording1.h5
+```
